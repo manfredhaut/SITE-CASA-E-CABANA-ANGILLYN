@@ -1,0 +1,21 @@
+AJUSTES OPCIONAIS NO <head> DO index.html (SEM ALTERAR NADA NO VISUAL/FRONTEND)
+================================================================================
+
+Quando quiser melhorar ainda mais as prévias de compartilhamento (WhatsApp/Google) do index.html
+sem alterar absolutamente nada no layout visual da página:
+
+1. ADICIONAR logo abaixo de <link rel="canonical" ...>:
+   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+
+2. SUBSTITUIR a URL de imagem com espaços e "&" em og:image, twitter:image e no JSON-LD ("image")
+   DE:
+   https://www.casaecabanaangillyn.com.br/CASA & CABANA ANGILLYN TRANSPARENTE.png
+
+   PARA (foto real já existente no repositório, com codificação correta):
+   https://www.casaecabanaangillyn.com.br/CABANA%20ANGILLYN_num_01.jpeg
+   (ou https://www.casaecabanaangillyn.com.br/Casa%20Angillyn%20-%20Espa%C3%A7o%20Fam%C3%ADlia.jpg)
+
+3. (Opcional) Adicionar no rodapé do index.html 5 links discretos para as páginas novas
+   (cabana-pomerode.html, casa-familia-pomerode.html, suite-pomerode.html,
+   eventos-pomerode-hospedagem.html e hospedagem-perto-blumenau-oktoberfest.html)
+   para distribuir autoridade interna da home para elas.
